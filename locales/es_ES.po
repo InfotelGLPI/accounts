@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 07:58+0000\n"
+"POT-Creation-Date: 2026-12-04 06:56+0000\n"
 "PO-Revision-Date: 2020-11-02 15:26+0000\n"
 "Last-Translator: FranciscoFJ <dev-ooo@satel-sa.com>, 2026\n"
 "Language-Team: Spanish (Spain) (https://app.transifex.com/infotelGLPI/teams/"
@@ -74,8 +74,8 @@ msgstr "Cuentas caducadas"
 msgid "Accounts expired for more than"
 msgstr "Cuentas vencidas por más de"
 
-#: src/NotificationTargetAccount.php:322 src/Account.php:1582
-#: src/Account.php:1700
+#: src/Account.php:1582 src/Account.php:1700
+#: src/NotificationTargetAccount.php:322
 msgid "Accounts expired or accounts which expire"
 msgstr "Cuentas expiradas o cuentas por expirar"
 
@@ -87,7 +87,7 @@ msgstr "Cuentas que expiran en menos de"
 msgid "Accounts which expire"
 msgstr "Cuentas que expiran"
 
-#: ⁨standard input⁩:57 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:57
 msgctxt "button"
 msgid "Add"
 msgstr "Agregar"
@@ -102,9 +102,9 @@ msgstr "Agregar un estado sin uso para el correo de vencimiento"
 msgid "Affected Group"
 msgstr "Grupo en cuestión"
 
-#: src/NotificationTargetAccount.php:65 src/NotificationTargetAccount.php:188
-#: src/NotificationTargetAccount.php:242 src/NotificationTargetAccount.php:303
-#: src/Account_Item.php:502 src/Account.php:356 src/Account.php:364
+#: src/Account.php:356 src/Account.php:364 src/NotificationTargetAccount.php:65
+#: src/NotificationTargetAccount.php:188 src/NotificationTargetAccount.php:242
+#: src/NotificationTargetAccount.php:303 src/Account_Item.php:502
 #: ⁨standard input⁩:416 ⁨standard input⁩:425
 msgid "Affected User"
 msgstr "Usuario en cuestión"
@@ -142,7 +142,7 @@ msgstr "Limpiar"
 msgid "Close"
 msgstr ""
 
-#: ⁨standard input⁩:98 ⁨standard input⁩:553
+#: ⁨standard input⁩:553 ⁨standard input⁩:98
 msgid "Comment"
 msgid_plural "Comments"
 msgstr[0] "Comentario"
@@ -209,12 +209,12 @@ msgstr "Dejar vacío para infinito"
 msgid "Encrypted password"
 msgstr ""
 
-#: src/AesKey.php:76 src/AesKey.php:85 src/AesKey.php:362 src/AesKey.php:370
-#: src/Account.php:2128 src/Account.php:2132 ⁨standard input⁩:71
-#: ⁨standard input⁩:191 ⁨standard input⁩:260 ⁨standard input⁩:66 ⁨standard input⁩:70
+#: src/Account.php:2128 src/Account.php:2132 src/AesKey.php:76
+#: src/AesKey.php:85 src/AesKey.php:362 src/AesKey.php:370 ⁨standard input⁩:70
+#: ⁨standard input⁩:71 ⁨standard input⁩:191 ⁨standard input⁩:260 ⁨standard input⁩:66
 #, fuzzy
 msgid "Encryption key"
-msgid_plural "Encryption key"
+msgid_plural "Encryption keys"
 msgstr[0] "Clave de cifrado"
 msgstr[1] "Claves de cifrado"
 msgstr[2] "Claves de cifrado"
@@ -248,7 +248,7 @@ msgstr ""
 msgid "Filter"
 msgstr "Filtrar"
 
-#: src/Hash.php:58 src/Hash.php:184 src/AesKey.php:342 src/Account.php:347
+#: src/Account.php:347 src/Hash.php:58 src/Hash.php:184 src/AesKey.php:342
 #: ⁨standard input⁩:146 ⁨standard input⁩:168
 msgid "Fingerprint"
 msgid_plural "Fingerprints"
@@ -304,7 +304,7 @@ msgstr "Minúscula"
 msgid "Modification of the encryption key for all passwords"
 msgstr "Modificación de la clave de cifrado para todas las contraseñas"
 
-#: ⁨standard input⁩:54 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:54
 msgid "Name"
 msgstr "Nombre"
 
@@ -360,7 +360,7 @@ msgstr ""
 "Por favor, no utilice caracteres especiales como / \\ apóstrofo o & en las "
 "claves de cifrado, ya que no podrá modificarlas posteriormente."
 
-#: ⁨standard input⁩:39 ⁨standard input⁩:58 ⁨standard input⁩:145
+#: ⁨standard input⁩:145 ⁨standard input⁩:39 ⁨standard input⁩:58
 msgid "Please fill the encryption key"
 msgstr "Por favor, introduzca la clave de cifrado"
 
@@ -383,7 +383,7 @@ msgid ""
 "encryption key for all passwords\", typing the same key as old and new key."
 msgstr ""
 
-#: ⁨standard input⁩:34 ⁨standard input⁩:65
+#: ⁨standard input⁩:65 ⁨standard input⁩:34
 msgctxt "button"
 msgid "Save"
 msgstr "Guardar"
@@ -607,9 +607,9 @@ msgstr ""
 "Advertencia: la contraseña cifrada es muy larga y puede indicar un problema "
 "con la clave de cifrado."
 
-#: front/hash.form.php:86 src/Report.php:113 src/Account_Item.php:541
-#: ⁨standard input⁩:222 ⁨standard input⁩:299 ⁨standard input⁩:587 ⁨standard input⁩:618
-#: ⁨standard input⁩:48 ⁨standard input⁩:32
+#: src/Report.php:113 src/Account_Item.php:541 front/hash.form.php:86
+#: ⁨standard input⁩:32 ⁨standard input⁩:222 ⁨standard input⁩:299 ⁨standard input⁩:587
+#: ⁨standard input⁩:618 ⁨standard input⁩:48
 msgid "Wrong encryption key"
 msgstr "Clave de cifrado errónea"
 

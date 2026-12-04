@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 07:58+0000\n"
+"POT-Creation-Date: 2026-12-04 06:56+0000\n"
 "PO-Revision-Date: 2020-11-02 15:26+0000\n"
 "Last-Translator: Kaya Zeren <kayazeren@gmail.com>, 2026\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/infotelGLPI/teams/"
@@ -79,8 +79,8 @@ msgstr "Süresi dolmuş hesaplar"
 msgid "Accounts expired for more than"
 msgstr "Şu zamandan önce süresi dolmuş hesaplar"
 
-#: src/NotificationTargetAccount.php:322 src/Account.php:1582
-#: src/Account.php:1700
+#: src/Account.php:1582 src/Account.php:1700
+#: src/NotificationTargetAccount.php:322
 msgid "Accounts expired or accounts which expire"
 msgstr "Süresi dolmuş ya da dolan hesaplar"
 
@@ -92,7 +92,7 @@ msgstr "Şu zaman içinde süresi dolacak hesaplar"
 msgid "Accounts which expire"
 msgstr "Süresi dolan hesaplar"
 
-#: ⁨standard input⁩:57 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:57
 msgctxt "button"
 msgid "Add"
 msgstr "Ekle"
@@ -107,9 +107,9 @@ msgstr "Süre dolma e-postasına kullanılmıyor durumu eklensin"
 msgid "Affected Group"
 msgstr "Etkilenen grup"
 
-#: src/NotificationTargetAccount.php:65 src/NotificationTargetAccount.php:188
-#: src/NotificationTargetAccount.php:242 src/NotificationTargetAccount.php:303
-#: src/Account_Item.php:502 src/Account.php:356 src/Account.php:364
+#: src/Account.php:356 src/Account.php:364 src/NotificationTargetAccount.php:65
+#: src/NotificationTargetAccount.php:188 src/NotificationTargetAccount.php:242
+#: src/NotificationTargetAccount.php:303 src/Account_Item.php:502
 #: ⁨standard input⁩:416 ⁨standard input⁩:425
 msgid "Affected User"
 msgstr "Etkilenen kullanıcı"
@@ -147,7 +147,7 @@ msgstr "Temizle"
 msgid "Close"
 msgstr "Kapat"
 
-#: ⁨standard input⁩:98 ⁨standard input⁩:553
+#: ⁨standard input⁩:553 ⁨standard input⁩:98
 msgid "Comment"
 msgid_plural "Comments"
 msgstr[0] "Yorum"
@@ -212,11 +212,12 @@ msgstr "Sonsuz olması için boş bırakın"
 msgid "Encrypted password"
 msgstr "Şifrelenmiş parola"
 
-#: src/AesKey.php:76 src/AesKey.php:85 src/AesKey.php:362 src/AesKey.php:370
-#: src/Account.php:2128 src/Account.php:2132 ⁨standard input⁩:71
-#: ⁨standard input⁩:191 ⁨standard input⁩:260 ⁨standard input⁩:66 ⁨standard input⁩:70
+#: src/Account.php:2128 src/Account.php:2132 src/AesKey.php:76
+#: src/AesKey.php:85 src/AesKey.php:362 src/AesKey.php:370 ⁨standard input⁩:70
+#: ⁨standard input⁩:71 ⁨standard input⁩:191 ⁨standard input⁩:260 ⁨standard input⁩:66
+#, fuzzy
 msgid "Encryption key"
-msgid_plural "Encryption key"
+msgid_plural "Encryption keys"
 msgstr[0] "Şifreleme anahtarı"
 msgstr[1] "Şifreleme anahtarı"
 
@@ -249,7 +250,7 @@ msgstr "Dışa aktar"
 msgid "Filter"
 msgstr "Süz"
 
-#: src/Hash.php:58 src/Hash.php:184 src/AesKey.php:342 src/Account.php:347
+#: src/Account.php:347 src/Hash.php:58 src/Hash.php:184 src/AesKey.php:342
 #: ⁨standard input⁩:146 ⁨standard input⁩:168
 msgid "Fingerprint"
 msgid_plural "Fingerprints"
@@ -304,7 +305,7 @@ msgstr "Küçük harfler"
 msgid "Modification of the encryption key for all passwords"
 msgstr "Tüm parolalar için şifreleme anahtarının değiştirilmesi"
 
-#: ⁨standard input⁩:54 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:54
 msgid "Name"
 msgstr "Ad"
 
@@ -360,7 +361,7 @@ msgstr ""
 "Lütfen şifreleme anahtarlarında, / \\ ' \" & gibi özel karakterler "
 "kullanmayın. Yoksa daha sonra değiştiremezsiniz."
 
-#: ⁨standard input⁩:39 ⁨standard input⁩:58 ⁨standard input⁩:145
+#: ⁨standard input⁩:145 ⁨standard input⁩:39 ⁨standard input⁩:58
 msgid "Please fill the encryption key"
 msgstr "Lütfen şifreleme anahtarını yazın"
 
@@ -386,7 +387,7 @@ msgstr ""
 "şifreleme anahtarını değiştirme\" sekmesinden eski ve yeni anahtarla aynı "
 "anahtarı yazın."
 
-#: ⁨standard input⁩:34 ⁨standard input⁩:65
+#: ⁨standard input⁩:65 ⁨standard input⁩:34
 msgctxt "button"
 msgid "Save"
 msgstr "Kaydet"
@@ -622,9 +623,9 @@ msgstr ""
 "Uyarı: Şifrelenmiş parola çok uzun. Bu durum şifreleme anahtarında bir sorun "
 "olduğunu gösterebilir."
 
-#: front/hash.form.php:86 src/Report.php:113 src/Account_Item.php:541
-#: ⁨standard input⁩:222 ⁨standard input⁩:299 ⁨standard input⁩:587 ⁨standard input⁩:618
-#: ⁨standard input⁩:48 ⁨standard input⁩:32
+#: src/Report.php:113 src/Account_Item.php:541 front/hash.form.php:86
+#: ⁨standard input⁩:32 ⁨standard input⁩:222 ⁨standard input⁩:299 ⁨standard input⁩:587
+#: ⁨standard input⁩:618 ⁨standard input⁩:48
 msgid "Wrong encryption key"
 msgstr "Şifreleme anahtarı yanlış"
 

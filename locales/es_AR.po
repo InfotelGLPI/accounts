@@ -2,26 +2,28 @@
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
+#
 # Translators:
 # Xavier CAILLAUD <thetsmr@gmail.com>, 2020
 # Luis Angel Uriarte <luisuriarte@gmail.com>, 2020
 # Alan Lehoux, 2026
-# 
+#
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16 10:00+0000\n"
+"POT-Creation-Date: 2026-12-04 06:56+0000\n"
 "PO-Revision-Date: 2020-11-02 15:26+0000\n"
 "Last-Translator: Alan Lehoux, 2026\n"
-"Language-Team: Spanish (Argentina) (https://app.transifex.com/infotelGLPI/teams/12352/es_AR/)\n"
+"Language-Team: Spanish (Argentina) (https://app.transifex.com/infotelGLPI/"
+"teams/12352/es_AR/)\n"
+"Language: es_AR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es_AR\n"
-"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
+"1 : 2;\n"
 
 #: ⁨standard input⁩:111
 #, php-format
@@ -83,8 +85,8 @@ msgstr "Cuentas expiradas"
 msgid "Accounts expired for more than"
 msgstr "Cuentas vencidas por más de"
 
-#: src/NotificationTargetAccount.php:322 src/Account.php:1582
-#: src/Account.php:1700
+#: src/Account.php:1582 src/Account.php:1700
+#: src/NotificationTargetAccount.php:322
 msgid "Accounts expired or accounts which expire"
 msgstr "Cuentas vencidas o cuentas por vencer"
 
@@ -96,7 +98,7 @@ msgstr "Cuentas por vencer en menos de"
 msgid "Accounts which expire"
 msgstr "Cuentas por vencer"
 
-#: ⁨standard input⁩:57 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:57
 msgctxt "button"
 msgid "Add"
 msgstr "Agregar"
@@ -111,10 +113,10 @@ msgstr "Agregar un estado sin usar para el envío de correo de vencimiento"
 msgid "Affected Group"
 msgstr "Grupo afectado"
 
-#: src/NotificationTargetAccount.php:65 src/NotificationTargetAccount.php:188
-#: src/NotificationTargetAccount.php:242 src/NotificationTargetAccount.php:303
-#: src/Account_Item.php:502 src/Account.php:356 src/Account.php:364 ⁨standard
-#: input⁩:416 ⁨standard input⁩:425
+#: src/Account.php:356 src/Account.php:364 src/NotificationTargetAccount.php:65
+#: src/NotificationTargetAccount.php:188 src/NotificationTargetAccount.php:242
+#: src/NotificationTargetAccount.php:303 src/Account_Item.php:502
+#: ⁨standard input⁩:416 ⁨standard input⁩:425
 msgid "Affected User"
 msgstr "Usuario afectado"
 
@@ -151,7 +153,7 @@ msgstr "Limpiar"
 msgid "Close"
 msgstr "Cerrar"
 
-#: ⁨standard input⁩:98 ⁨standard input⁩:553
+#: ⁨standard input⁩:553 ⁨standard input⁩:98
 msgid "Comment"
 msgid_plural "Comments"
 msgstr[0] "Comentario"
@@ -218,11 +220,12 @@ msgstr "Vacío para infinito"
 msgid "Encrypted password"
 msgstr "Contraseña cifrada"
 
-#: src/AesKey.php:76 src/AesKey.php:85 src/AesKey.php:362 src/AesKey.php:370
-#: src/Account.php:2128 src/Account.php:2132 ⁨standard input⁩:71 ⁨standard
-#: input⁩:191 ⁨standard input⁩:260 ⁨standard input⁩:66 ⁨standard input⁩:70
+#: src/Account.php:2128 src/Account.php:2132 src/AesKey.php:76
+#: src/AesKey.php:85 src/AesKey.php:362 src/AesKey.php:370 ⁨standard input⁩:70
+#: ⁨standard input⁩:71 ⁨standard input⁩:191 ⁨standard input⁩:260 ⁨standard input⁩:66
+#, fuzzy
 msgid "Encryption key"
-msgid_plural "Encryption key"
+msgid_plural "Encryption keys"
 msgstr[0] "Clave de cifrado"
 msgstr[1] "Claves de cifrado"
 msgstr[2] "Claves de cifrado"
@@ -256,7 +259,7 @@ msgstr "Exportar"
 msgid "Filter"
 msgstr "Filtro"
 
-#: src/Hash.php:58 src/Hash.php:184 src/AesKey.php:342 src/Account.php:347
+#: src/Account.php:347 src/Hash.php:58 src/Hash.php:184 src/AesKey.php:342
 #: ⁨standard input⁩:146 ⁨standard input⁩:168
 msgid "Fingerprint"
 msgid_plural "Fingerprints"
@@ -312,7 +315,7 @@ msgstr "Minúscula"
 msgid "Modification of the encryption key for all passwords"
 msgstr "Modificación de la clave de cifrado para todas las contraseñas"
 
-#: ⁨standard input⁩:54 ⁨standard input⁩:60
+#: ⁨standard input⁩:60 ⁨standard input⁩:54
 msgid "Name"
 msgstr "Nombre"
 
@@ -368,7 +371,7 @@ msgstr ""
 "Por favor, no uses caracteres especiales como / \\ apóstrofe ampersand en "
 "las claves de cifrado, o no vas a poder cambiarla después."
 
-#: ⁨standard input⁩:39 ⁨standard input⁩:58 ⁨standard input⁩:145
+#: ⁨standard input⁩:145 ⁨standard input⁩:39 ⁨standard input⁩:58
 msgid "Please fill the encryption key"
 msgstr "Por favor, completá la clave de cifrado"
 
@@ -394,7 +397,7 @@ msgstr ""
 "cifrado para todas las contraseñas\", ingresando la misma clave como clave "
 "anterior y clave nueva."
 
-#: ⁨standard input⁩:34 ⁨standard input⁩:65
+#: ⁨standard input⁩:65 ⁨standard input⁩:34
 msgctxt "button"
 msgid "Save"
 msgstr "Guardar"
@@ -487,8 +490,8 @@ msgstr ""
 "La clave de cifrado ya no está disponible, por favor volvé a mostrar la "
 "lista antes de exportarla"
 
-#: front/hash.form.php:102 ⁨standard input⁩:65 ⁨standard input⁩:154 ⁨standard
-#: input⁩:77
+#: front/hash.form.php:102 ⁨standard input⁩:65 ⁨standard input⁩:154
+#: ⁨standard input⁩:77
 #, php-format
 msgid "The encryption key must be at least %d characters long"
 msgstr "La clave de cifrado debe tener al menos %d caracteres"
@@ -538,8 +541,7 @@ msgstr ""
 
 #: src/Account.php:589 tests/PasswordHistoryTest.php:295
 msgid "The submitted password is not integrity protected and was ignored"
-msgstr ""
-"La contraseña enviada no tiene protección de integridad y fue ignorada"
+msgstr "La contraseña enviada no tiene protección de integridad y fue ignorada"
 
 #: src/Account.php:500 src/Account.php:657
 msgid "The submitted secret uses a former encryption format and was ignored"
@@ -550,8 +552,8 @@ msgid ""
 "There is no encryption key associated to this account, please select one "
 "above"
 msgstr ""
-"No hay ninguna clave de cifrado asociada a esta cuenta, por favor seleccioná"
-" una arriba"
+"No hay ninguna clave de cifrado asociada a esta cuenta, por favor seleccioná "
+"una arriba"
 
 #: src/Account.php:896 src/Account.php:945
 msgid "There is no encryption key for this entity"
@@ -560,8 +562,7 @@ msgstr "No hay una clave de cifrado para esta entidad"
 #: ⁨standard input⁩:121
 msgid ""
 "This fingerprint still uses the former unsalted verifier, which is cheap to "
-"attack offline. Change the encryption key to migrate it to the salted "
-"format."
+"attack offline. Change the encryption key to migrate it to the salted format."
 msgstr ""
 "Esta huella digital todavía usa el verificador anterior sin sal, que es "
 "fácil de atacar sin conexión. Cambiá la clave de cifrado para migrarla al "
@@ -638,9 +639,9 @@ msgstr ""
 "Advertencia: la contraseña cifrada es muy larga y puede indicar un problema "
 "con la clave de cifrado."
 
-#: front/hash.form.php:86 src/Report.php:113 src/Account_Item.php:541
-#: ⁨standard input⁩:222 ⁨standard input⁩:299 ⁨standard input⁩:587 ⁨standard
-#: input⁩:618 ⁨standard input⁩:48 ⁨standard input⁩:32
+#: src/Report.php:113 src/Account_Item.php:541 front/hash.form.php:86
+#: ⁨standard input⁩:32 ⁨standard input⁩:222 ⁨standard input⁩:299 ⁨standard input⁩:587
+#: ⁨standard input⁩:618 ⁨standard input⁩:48
 msgid "Wrong encryption key"
 msgstr "Clave de cifrado incorrecta"
 
