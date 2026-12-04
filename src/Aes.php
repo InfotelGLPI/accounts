@@ -42,10 +42,10 @@ class Aes
     /**
      * AES Cipher function: encrypt 'input' with Rijndael algorithm
      *
-     * @param input message as byte-array (16 bytes)
-     * @param w     key schedule as 2D byte-array (Nr+1 x Nb bytes) -
-     *              generated from the cipher key by keyExpansion()
-     * @return      ciphertext as byte-array (16 bytes)
+     * @param array $input message as byte-array (16 bytes)
+     * @param array $w     key schedule as 2D byte-array (Nr+1 x Nb bytes) -
+     *                     generated from the cipher key by keyExpansion()
+     * @return array ciphertext as byte-array (16 bytes)
      */
     public static function cipher($input, $w)    // main cipher function [§5.1]
     {
@@ -134,8 +134,8 @@ class Aes
      * Key expansion for Rijndael cipher(): performs key expansion on cipher key
      * to generate a key schedule
      *
-     * @param key cipher key byte-array (16 bytes)
-     * @return    key schedule as 2D byte-array (Nr+1 x Nb bytes)
+     * @param array $key cipher key byte-array (16 bytes)
+     * @return array key schedule as 2D byte-array (Nr+1 x Nb bytes)
      */
     public static function keyExpansion($key)  // generate Key Schedule from Cipher Key [§5.2]
     {
